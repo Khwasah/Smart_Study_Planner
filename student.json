@@ -1,0 +1,26 @@
+{
+    "Name": "SUGAM",
+    "Subjects": [
+        "MATH",
+        "SCIENCE",
+        "BIOLOGY",
+        "PHYSICS",
+        "CHEMISTRY",
+        "nepali",
+        "english"
+    ],
+    "Schedule": {
+        "Name": "SUGAM",
+        "Subjects": [
+            "MATH",
+            "SCIENCE",
+            "BIOLOGY",
+            "PHYSICS",
+            "CHEMISTRY",
+            "nepali",
+            "english"
+        ],
+        "Study schedule": "3",
+        "Hours of study": 1
+    }
+}
